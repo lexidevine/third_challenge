@@ -1,6 +1,5 @@
 // 🎯 High-Low Number Guessing Game Starter
 // You will use prompt(), alert(), and confirm() to make an interactive guessing game!
-
 function playHighLowGame() {
   // Welcome message
     window.alert("🎮 Welcome to the High-Low Number Guessing Game!");
@@ -47,20 +46,12 @@ function playHighLowGame() {
     if (window.confirm("Anotha one? #djkhaled")) {
       playHighLowGame();
     } else {
-        window.alert("Thanks for playing!");
+        window.alert('Curtain call!\n' +
+          'See ya next time, playa!');
     }
-  // Inside your loop:
-  // 1️⃣ Convert the input to a number using parseInt()
-  // 2️⃣ Check if the guess is too high, too low, or correct
-  // 3️⃣ Use window.alert() to tell the player the result
-  // 4️⃣ Count the number of attempts
 
-  // TODO: When the player guesses correctly:
-  // - Alert them that they won and show how many attempts it took
-  // - Ask if they want to play again using window.confirm()
-  // - If yes, call playHighLowGame() again
-  // - If no, show a “Thanks for playing” message
-}
+    // Final Stats Summary
+  }
 
-// 🚀 Call the function to start the game
-playHighLowGame();
+  // 🚀 Call the function to start the game
+  playHighLowGame();
